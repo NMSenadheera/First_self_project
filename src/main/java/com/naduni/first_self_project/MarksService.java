@@ -16,6 +16,7 @@ public class MarksService {
     }
 
     public void insertMarks(Marks marks){
+
         marksRepository.save(marks);
     }
 }

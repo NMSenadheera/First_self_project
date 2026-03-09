@@ -1,3 +1,12 @@
 GET http://localhost:8080/hello
 
 ###
+POST http://localhost:8080/student-marks
+Content-Type: application/json
+
+{
+  "marks": 25
+}
+
+###
+GET http://localhost:8080/student-marks

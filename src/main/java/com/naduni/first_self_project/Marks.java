@@ -11,21 +11,21 @@ import java.util.Objects;
 public class Marks {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int id;
-    private String mark;
+    private Integer id;
+    private Integer marks;
 
     public Marks(){
 
     }
-    public Marks(Integer id, String mark){
+    public Marks(Integer id, Integer marks){
         this.id=id;
-        this.mark=mark;
+        this.marks=marks;
     }
 
     public int getId(){return id;}
-    public String getMark(){return mark;}
+    public int getMarks(){return marks;}
 
-    public void setMark(String mark){this.mark=mark;}
+    public void setMarks(int marks){this.marks=marks;}
     public void setId(Integer id){this.id=id;}
 
     @Override
@@ -33,9 +33,9 @@ public class Marks {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         Marks that = (Marks) o;
-        return Objects.equals(id, that.id) && Objects.equals(mark, that.mark);
+        return Objects.equals(id, that.id) && Objects.equals(marks, that.marks);
     }
 
     @Override
-    public int hashCode() {return Objects.hash(id, mark);}
+    public int hashCode() {return Objects.hash(id, marks);}
 }
